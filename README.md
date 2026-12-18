@@ -110,7 +110,7 @@
 ## 🔗 Connect with Me
 <p align="center">
   <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/anthonydegeilh/">
+  <a target="_blank" href="https://www.linkedin.com/in/anthonydegeilh/">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40"/> LinkedIn
   </a>
   <!-- Espaces insécables -->
@@ -122,7 +122,7 @@
   <!-- Espaces insécables -->
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <!-- Site perso -->
-  <a href="https://anthonydegeilh.dev">
+  <a target="_blank" href="https://anthonydegeilh.dev">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" /> Mon site perso
   </a>
 </p>
