@@ -122,7 +122,7 @@
   <!-- Espaces insécables -->
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <!-- Site perso -->
-  <a href="anthonydegeilh.dev">
+  <a href="https://anthonydegeilh.dev">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" /> Mon site perso
   </a>
 </p>
